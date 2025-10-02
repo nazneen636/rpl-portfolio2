@@ -5,7 +5,7 @@ import Footer from "./Footer";
 
 const Root = () => {
   return (
-    <div className="relative">
+    <div className="relative px-5 md:px-0">
       <div className="fixed z-50 w-full left-0 top-0 ">
         <Nav />
       </div>
